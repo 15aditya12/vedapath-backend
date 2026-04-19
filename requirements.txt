@@ -8,3 +8,4 @@ python-multipart==0.0.12
 python-dotenv==1.0.1
 slowapi==0.1.9
 cachetools==5.5.0
+razorpay==1.4.2

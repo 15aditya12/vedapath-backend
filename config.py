@@ -24,6 +24,12 @@ class Settings(BaseSettings):
     # API Keys
     openai_api_key: str = ""
     youtube_api_key: str = ""
+    razorpay_key_id: str = ""
+    razorpay_key_secret: str = ""
+
+    # Supabase (for webhook to update subscriptions)
+    supabase_url: str = ""
+    supabase_service_key: str = ""
 
     # CORS — comma-separated origins or "*"
     cors_origins: str = "*"

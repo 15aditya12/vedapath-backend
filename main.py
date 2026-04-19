@@ -25,7 +25,7 @@ from slowapi.util import get_remote_address
 
 from config import get_settings
 from models.schemas import HealthResponse
-from routers import dharma, panchang, videos
+from routers import dharma, panchang, videos, payments
 
 # ─── Logging ──────────────────────────────────────────────────────────────────
 
@@ -112,6 +112,7 @@ API_PREFIX = "/api/v1"
 app.include_router(dharma.router, prefix=API_PREFIX)
 app.include_router(panchang.router, prefix=API_PREFIX)
 app.include_router(videos.router, prefix=API_PREFIX)
+app.include_router(payments.router, prefix=API_PREFIX)
 
 
 # ─── Health Check ─────────────────────────────────────────────────────────────
